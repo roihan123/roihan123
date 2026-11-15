@@ -19,6 +19,6 @@ learning Rust rn..
 
 ### skills
 
-* **Languages:** Python, TypeScript, JavaScript, C++, Lua, AutoHotkey(AHK), HTML, CSS
-* **Web Stack:** Next.js, React, Tailwind CSS, TanStack Query, Prisma, Supabase, PostgreSQL, Node.js, Electron
+* **Languages:** Python, TypeScript, JavaScript, C++, Lua, AutoHotkey(AHK), HTML, CSS, Dart
+* **Tech Stack:** Next.js, React, Tailwind CSS, TanStack Query, Prisma, Supabase, PostgreSQL, Node.js, Electron, Flutter
 * **AI:** OpenCV, YOLO, InsightFace (ArcFace), PyTorch, LightGBM, XGBoost
