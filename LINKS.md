@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/roihan123"><img src="assets/tab-home.svg" width="98" height="32" alt="Home"></a> <a href="https://github.com/roihan123/roihan123/blob/main/PROJECTS.md"><img src="assets/tab-projects.svg" width="98" height="32" alt="Projects"></a> <a href="https://github.com/roihan123/roihan123/blob/main/LINKS.md"><img src="assets/tab-links-active.svg" width="98" height="32" alt="Links (active)"></a>
+  <a href="https://github.com/roihan123"><img src="assets/tab-home.svg" width="100" height="28" alt="Home"></a> <a href="https://github.com/roihan123/roihan123/blob/main/PROJECTS.md"><img src="assets/tab-projects.svg" width="100" height="28" alt="Projects"></a> <a href="https://github.com/roihan123/roihan123/blob/main/LINKS.md"><img src="assets/tab-links-active.svg" width="100" height="28" alt="Links (active)"></a>
 </p>
 
 ---
