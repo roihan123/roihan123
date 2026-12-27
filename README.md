@@ -15,6 +15,7 @@ learning Rust rn..
 * [BSS hive builder](https://bee.roihan123.xyz/)
 * [my loml traker](https://lovetime.roihan123.xyz/)
 * [my discord (text me here)](https://discord.gg/mGrzZkAQg4)
+* [support me](https://sociabuzz.com/roijett/support)
 
 ---
 
