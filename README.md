@@ -33,7 +33,7 @@ learning Rust rn..
 | | [**MCPVP-Macro-0Delay**](https://github.com/roihan123/MCPVP-Macro-0Delay) | C++20 / Win32 | 1-tick Minecraft Java macro switcher with pixel-art UI |
 | <img src="https://raw.githubusercontent.com/roihan123/noteroihan/main/src-tauri/icons/64x64.png" width="28" height="28" alt="noteroihan"> | [**noteroihan**](https://github.com/roihan123/noteroihan) | Rust / Tauri / TS | Local-first Discord-style personal notes app for Windows & Android |
 
-[View all 11 projects](https://github.com/roihan123/roihan123/blob/main/PROJECTS.md)
+[View all 12 projects](https://github.com/roihan123/roihan123/blob/main/PROJECTS.md)
 
 ---
 
@@ -47,4 +47,4 @@ learning Rust rn..
 
 ### links
 
-[support me](https://sociabuzz.com/roijett/support) / [discord](https://discord.gg/mGrzZkAQg4) / [instagram](https://www.instagram.com/roihan123_) / [email](https://mail.google.com/mail/u/0/?tf=cm&fs=1&to=kiagusroihan0@gmail.com) / [linkedin](https://www.linkedin.com/in/roihan123/) / [all links](https://github.com/roihan123/roihan123/blob/main/LINKS.md)
+[website](https://roihan123.vercel.app) / [support me](https://sociabuzz.com/roijett/support) / [discord](https://discord.gg/mGrzZkAQg4) / [instagram](https://www.instagram.com/roihan123_) / [email](https://mail.google.com/mail/u/0/?tf=cm&fs=1&to=kiagusroihan0@gmail.com) / [linkedin](https://www.linkedin.com/in/roihan123/) / [all links](https://github.com/roihan123/roihan123/blob/main/LINKS.md)
