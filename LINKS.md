@@ -1,31 +1,29 @@
 <p align="center">
-  <img src="assets/header-links.png" width="800" height="116" alt="Links: socials, live apps, and support for roihan123" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.png">
+    <img src="assets/logo-light.png" width="56" height="56" alt="123 logo">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/roihan123"><img src="assets/tab-home.png" width="260" height="54" alt="Open Home tab" /></a>&nbsp;<a href="https://github.com/roihan123/roihan123/blob/main/PROJECTS.md"><img src="assets/tab-projects.png" width="260" height="54" alt="Open Projects tab" /></a>&nbsp;<a href="https://github.com/roihan123/roihan123/blob/main/LINKS.md"><img src="assets/tab-links-active.png" width="260" height="54" alt="Links tab (active)" /></a>
+  <a href="https://github.com/roihan123"><img src="assets/tab-home.svg" width="98" height="32" alt="Home"></a> <a href="https://github.com/roihan123/roihan123/blob/main/PROJECTS.md"><img src="assets/tab-projects.svg" width="98" height="32" alt="Projects"></a> <a href="https://github.com/roihan123/roihan123/blob/main/LINKS.md"><img src="assets/tab-links-active.svg" width="98" height="32" alt="Links (active)"></a>
 </p>
 
-<p align="center">
-  <a href="https://sociabuzz.com/roijett/support"><img src="assets/link-support.png" width="800" height="96" alt="Support Me on SociaBuzz: sociabuzz.com/roijett/support" /></a>
-</p>
+---
 
-<p align="center">
-  <img src="assets/sec-contact.png" width="800" height="40" alt="Socials and Contact: where to reach me" />
-</p>
+### support
 
-<p align="center">
-  <a href="https://discord.gg/mGrzZkAQg4"><img src="assets/link-discord.png" width="392" height="94" alt="Discord: text me here" /></a>&nbsp;&nbsp;<a href="https://www.instagram.com/roihan123_"><img src="assets/link-instagram.png" width="392" height="94" alt="Instagram: @roihan123_" /></a>
-</p>
+* **[support me (SociaBuzz)](https://sociabuzz.com/roijett/support)**
 
-<p align="center">
-  <a href="https://mail.google.com/mail/u/0/?tf=cm&fs=1&to=kiagusroihan0@gmail.com"><img src="assets/link-email.png" width="392" height="94" alt="Email Me: kiagusroihan0@gmail.com" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/roihan123/"><img src="assets/link-linkedin.png" width="392" height="94" alt="LinkedIn: linkedin.com/in/roihan123" /></a>
-</p>
+### socials & contact
 
-<p align="center">
-  <img src="assets/sec-live-tools.png" width="800" height="40" alt="Live Web Apps: tools running online" />
-</p>
+* **[discord (text me here)](https://discord.gg/mGrzZkAQg4)**
+* **[instagram](https://www.instagram.com/roihan123_)** (`@roihan123_`)
+* **[email me](https://mail.google.com/mail/u/0/?tf=cm&fs=1&to=kiagusroihan0@gmail.com)** (`kiagusroihan0@gmail.com`)
+* **[linkedin](https://www.linkedin.com/in/roihan123/)**
 
-<p align="center">
-  <a href="https://bee.roihan123.xyz/"><img src="assets/link-bss.png" width="392" height="94" alt="BSS Hive Builder: bee.roihan123.xyz" /></a>&nbsp;&nbsp;<a href="https://lovetime.roihan123.xyz/"><img src="assets/link-loml.png" width="392" height="94" alt="My LOML Tracker: lovetime.roihan123.xyz" /></a>
-</p>
+### live web apps
+
+* **[BSS hive builder](https://bee.roihan123.xyz/)** (`bee.roihan123.xyz`)
+* **[my loml tracker](https://lovetime.roihan123.xyz/)** (`lovetime.roihan123.xyz`)
