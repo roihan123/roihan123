@@ -36,5 +36,4 @@
 | | [**depth-clock**](https://github.com/roihan123/depth-clock) | Kotlin / Compose | Minimal native Android depth-effect & liquid-glass clock live wallpaper |
 | <img src="https://raw.githubusercontent.com/roihan123/noteroihan/main/src-tauri/icons/64x64.png" width="28" height="28" alt="noteroihan"> | [**noteroihan**](https://github.com/roihan123/noteroihan) | Rust / Tauri / TS | Local-first Discord-style personal notes app for Windows & Android |
 | <img src="https://raw.githubusercontent.com/roihan123/KuliahKu/main/KuliahKu/assets/images/KKlogo.png" width="28" height="19" alt="KuliahKu"> | [**KuliahKu**](https://github.com/roihan123/KuliahKu) | Dart / Flutter | Student academic app for schedules, tasks, lecture notes, and reminders |
-| | [**BSS Hive Builder**](https://bee.roihan123.xyz/) | Web App | Interactive Bee Swarm Simulator hive layout builder |
-| | [**MyLoveTime**](https://github.com/roihan123/mylovetime) | Next.js / Electron | Cross-platform live relationship time tracker ([live](https://lovetime.roihan123.xyz/)) |
+| | [**MyLoveTime**](https://github.com/roihan123/mylovetime) | Next.js / Electron | Cross-platform relationship time tracker |

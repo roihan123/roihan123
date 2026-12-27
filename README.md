@@ -33,7 +33,7 @@ learning Rust rn..
 | | [**MCPVP-Macro-0Delay**](https://github.com/roihan123/MCPVP-Macro-0Delay) | C++20 / Win32 | 1-tick Minecraft Java macro switcher with pixel-art UI |
 | <img src="https://raw.githubusercontent.com/roihan123/noteroihan/main/src-tauri/icons/64x64.png" width="28" height="28" alt="noteroihan"> | [**noteroihan**](https://github.com/roihan123/noteroihan) | Rust / Tauri / TS | Local-first Discord-style personal notes app for Windows & Android |
 
-[View all 12 projects](https://github.com/roihan123/roihan123/blob/main/PROJECTS.md)
+[View all 11 projects](https://github.com/roihan123/roihan123/blob/main/PROJECTS.md)
 
 ---
 
